@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="34" viewBox="0 0 440 34" role="img" aria-labelledby="title">
+  <title id="title">Frontend developer from Ukraine · React, Next.js and TypeScript</title>
+  <style>
+    text { font: bold 20px "SFMono-Regular", Consolas, "Liberation Mono", monospace; fill: #0969da }
+    @media (prefers-color-scheme: dark) { text { fill: #79c0ff } }
+    #stack { display: none }
+    @media (prefers-reduced-motion: no-preference) {
+      #stack { display: inline }
+      #role { animation: type 12s steps(31) -2s infinite }
+      #tools { animation: type 12s steps(28) -8s infinite }
+      #caret { opacity: 1; animation: move 6s steps(30) -2s infinite, blink .9s step-end infinite }
+    }
+    @keyframes type {
+      0%, 47%, 100% { width: 0 }
+      15%, 39% { width: 372px }
+    }
+    @keyframes move {
+      0%, 94%, 100% { transform: translateX(0) }
+      30%, 78% { transform: translateX(372px) }
+    }
+    @keyframes blink { 50% { opacity: 0 } }
+  </style>
+  <clipPath id="first"><rect id="role" width="372" height="34"/></clipPath>
+  <clipPath id="second"><rect id="tools" width="0" height="34"/></clipPath>
+  <g transform="translate(34 0)">
+    <text y="24" textLength="372" lengthAdjust="spacingAndGlyphs" clip-path="url(#first)">Frontend developer from Ukraine</text>
+    <text id="stack" y="24" textLength="372" lengthAdjust="spacingAndGlyphs" clip-path="url(#second)">React · Next.js · TypeScript</text>
+    <rect id="caret" x="2" y="5" width="2" height="24" fill="#4493f8" opacity="0"/>
+  </g>
+</svg>
