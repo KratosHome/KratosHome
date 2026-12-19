@@ -1,30 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="34" viewBox="0 0 440 34" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="34" viewBox="0 0 440 34" overflow="hidden" role="img" aria-labelledby="title">
   <title id="title">Frontend developer from Ukraine · React, Next.js and TypeScript</title>
   <style>
     text { font: bold 20px "SFMono-Regular", Consolas, "Liberation Mono", monospace; fill: #0969da }
     @media (prefers-color-scheme: dark) { text { fill: #79c0ff } }
-    #stack { display: none }
+    .caret { fill: #4493f8; opacity: 0 }
     @media (prefers-reduced-motion: no-preference) {
-      #stack { display: inline }
-      #role { animation: type 12s steps(31) -2s infinite }
-      #tools { animation: type 12s steps(28) -8s infinite }
-      #caret { opacity: 1; animation: move 6s steps(30) -2s infinite, blink .9s step-end infinite }
+      #lines { animation: swap 12s step-end -2s infinite }
+      .window, text { animation: type 6s steps(var(--chars)) -2s infinite }
+      .window { --offset: calc(0px - var(--width)) }
+      text { --offset: var(--width) }
+      .caret { animation: blink .9s step-end infinite }
+    }
+    @keyframes swap {
+      0%, 100% { transform: translateY(0) }
+      50% { transform: translateY(-48px) }
     }
     @keyframes type {
-      0%, 47%, 100% { width: 0 }
-      15%, 39% { width: 372px }
+      0%, 94%, 100% { transform: translateX(var(--offset)) }
+      30%, 78% { transform: translateX(0) }
     }
-    @keyframes move {
-      0%, 94%, 100% { transform: translateX(0) }
-      30%, 78% { transform: translateX(372px) }
+    @keyframes blink {
+      0%, 100% { opacity: 1 }
+      50% { opacity: 0 }
     }
-    @keyframes blink { 50% { opacity: 0 } }
   </style>
-  <clipPath id="first"><rect id="role" width="372" height="34"/></clipPath>
-  <clipPath id="second"><rect id="tools" width="0" height="34"/></clipPath>
-  <g transform="translate(34 0)">
-    <text y="24" textLength="372" lengthAdjust="spacingAndGlyphs" clip-path="url(#first)">Frontend developer from Ukraine</text>
-    <text id="stack" y="24" textLength="372" lengthAdjust="spacingAndGlyphs" clip-path="url(#second)">React · Next.js · TypeScript</text>
-    <rect id="caret" x="2" y="5" width="2" height="24" fill="#4493f8" opacity="0"/>
+  <g id="lines">
+    <g transform="translate(34 0)" style="--width: 372px; --chars: 31">
+      <g class="window">
+        <svg width="372" height="34" overflow="hidden">
+          <text y="24" textLength="372" lengthAdjust="spacingAndGlyphs">Frontend developer from Ukraine</text>
+        </svg>
+        <rect class="caret" x="374" y="5" width="2" height="24"/>
+      </g>
+    </g>
+    <g transform="translate(52 48)" style="--width: 336px; --chars: 28">
+      <g class="window">
+        <svg width="336" height="34" overflow="hidden">
+          <text y="24" textLength="336" lengthAdjust="spacingAndGlyphs">React · Next.js · TypeScript</text>
+        </svg>
+        <rect class="caret" x="338" y="5" width="2" height="24"/>
+      </g>
+    </g>
   </g>
 </svg>

@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Oleg</h1>
 
 <p align="center">
-  <img src="./assets/typing.svg" width="440" alt="Frontend developer from Ukraine · React, Next.js and TypeScript">
+  <img src="./assets/typing.svg?v=2" width="440" alt="Frontend developer from Ukraine · React, Next.js and TypeScript">
 </p>
 
 <p align="center">
